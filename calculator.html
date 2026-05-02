@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculator</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+
+<body class="calculator-page">
+
+<nav>
+  <h2>WanderLux</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="calculator.html">Calculator</a>
+    <a href="appointment.html">Appointment</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<section class="calculator">
+  <div class="calculator-container">
+
+  <h1>Trip Cost Calculator</h1>
+
+  <select id="destination">
+    <option value="799">Jammu and Kashmir</option>
+    <option value="999">Leh Ladhak</option>
+    <option value="699">Kedarkantha</option>
+  </select>
+
+  <input type="number" id="people" placeholder="Travellers">
+  <input type="number" id="days" placeholder="Days">
+
+  <button onclick="calculateTrip()">Calculate</button>
+
+  <h3 id="result"></h3>
+
+</div>
+</section>
+
+</body>
+</html>
